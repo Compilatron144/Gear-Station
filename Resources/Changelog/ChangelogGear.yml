@@ -207,5 +207,12 @@ Entries:
   id: 5601
   time: '2026-12-26T19:15:29.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/56
+- author: '[Compilatron]'
+  changes:
+  - message: Frezon now has an evac shuttle
+    type: Fix
+  id: 6701
+  time: '2026-12-27T00:08:32.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/67
 Order: -1
 
