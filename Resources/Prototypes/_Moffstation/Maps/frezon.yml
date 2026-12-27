@@ -14,7 +14,7 @@
             !type:NanotrasenNameGenerator
             prefixCreator: '14'
         - type: StationEmergencyShuttle
-          emergencyShuttlePath: /Maps/_Moffstation/Shuttles/emergency.yml
+          emergencyShuttlePath: /Maps/Shuttles/emergency.yml
         - type: StationJobs
           availableJobs: # 21 jobs total w/o latejoins, 27 jobs total w/ latejoins
             # "Where is X role?" you might be asking. I wanted to keep the roles intentionally lithe as
