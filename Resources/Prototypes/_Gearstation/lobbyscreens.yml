@@ -27,3 +27,15 @@
   background: /Textures/_Gearstation/LobbyScreens/snipah.webp
   title: lobby-state-background-snipah-title
   artist: lobby-state-background-snipah-artist
+
+- type: lobbyBackground
+  id: DragonAttack
+  background: /Textures/_Gearstation/LobbyScreens/DragonAttack.webp
+  title: lobby-state-background-dragonattack-title
+  artist: lobby-state-background-dragonattack-artist
+
+- type: lobbyBackground
+  id: BestiesForever
+  background: /Textures/_Gearstation/LobbyScreens/BestiesForever.webp
+  title: lobby-state-background-bestiesforever-title
+  artist: lobby-state-background-bestiesforever-artist
