@@ -1,17 +1,8 @@
 - files:
   - RunningLate.webp
-  license: "CC-BY-NC-SA-4.0"
-  copyright: "Saver310"
-  source: "https://github.com/gear-station/Gear-Station"
-
-- files:
   - DrunkardsSpreeRedux.png
-  license: "CC-BY-NC-SA-4.0"
-  copyright: "Saver310"
-  source: "https://github.com/polonium14/polonium-station"
-
-- files:
   - grantdeafedauthor.webp
+  - snipah.webp
   license: "CC-BY-NC-SA-4.0"
   copyright: "Saver310"
   source: "https://github.com/gear-station/Gear-Station"
@@ -22,8 +13,3 @@
   copyright: "Raylative, rendered from Space Station 14 sprites"
   source: "https://github.com/Raylative"
 
-- files:
-  - snipah.webp
-  license: "CC-BY-NC-SA-4.0"
-  copyright: "Saver310"
-  source: "https://github.com/gear-station/Gear-Station"
