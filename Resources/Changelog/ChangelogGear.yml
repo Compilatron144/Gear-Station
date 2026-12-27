@@ -214,5 +214,12 @@ Entries:
   id: 6701
   time: '2026-12-27T00:08:32.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/67
+- author: inari6666
+  changes:
+  - message: Added "Dragon Attack" and "Besties Forever" lobby art.
+    type: Add
+  id: 6801
+  time: '2026-12-27T03:49:03.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/68
 Order: -1
 
