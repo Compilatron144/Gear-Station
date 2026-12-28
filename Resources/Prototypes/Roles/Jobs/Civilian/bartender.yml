@@ -18,7 +18,7 @@
   id: BartenderGear
   equipment:
     #shoes: ClothingShoesColorBlack # 🌟Starlight🌟
-    id: BartenderPDA
+    #id: BartenderPDA # Gear - senior bartender
     ears: ClothingHeadsetService
   #storage:
     #back:

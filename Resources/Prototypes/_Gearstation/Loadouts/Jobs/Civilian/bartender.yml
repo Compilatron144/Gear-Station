@@ -1,0 +1,12 @@
+- type: loadout
+  id: BartenderPDA
+  equipment:
+    id: BartenderPDA
+
+- type: loadout
+  id: MixologistPDA
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorBar
+  equipment:
+    id: MixologistPDA
