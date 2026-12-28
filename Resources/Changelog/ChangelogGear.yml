@@ -221,5 +221,12 @@ Entries:
   id: 6801
   time: '2026-12-27T03:49:03.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/68
+- author: Saver310
+  changes:
+  - message: Eviscerated the bar mothroach.
+    type: Remove
+  id: 7001
+  time: '2026-12-28T14:47:57.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/70
 Order: -1
 
