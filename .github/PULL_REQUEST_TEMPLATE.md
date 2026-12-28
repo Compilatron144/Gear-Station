@@ -24,7 +24,7 @@ If your PR contains in-game changes you must provide screenshots/videos of the c
 If you want the players to know about changes made in this PR, specify them using the template outside the comment.
 This is shown in the changelog tab in-game and on the discord. Do not use technical language and keep it as short as possible whilst still using full sentences.
 
-:cl: [username]
+:cl: username
 - add: Added 90 new varieties of mothroach.
 - remove: Removed the entire game.
 - tweak: Moths can now eat everything but warning cones.
