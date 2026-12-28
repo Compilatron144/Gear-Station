@@ -46,6 +46,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-seniorchemist
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-chemist
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseMedicalPDA
@@ -78,6 +82,10 @@
     - WantedListCartridge
     - MedTekCartridge
     - NanoChatCartridge
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-brigmedic
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseMedicalPDA
@@ -110,6 +118,10 @@
     - WantedListCartridge
     - MedTekCartridge
     - NanoChatCartridge
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-corpsman
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseMedicalPDA
@@ -142,6 +154,10 @@
     - WantedListCartridge
     - MedTekCartridge
     - NanoChatCartridge
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-corpsman
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseSecurityPDA
@@ -331,6 +347,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-veteranblueshield
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-blueshield
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -408,6 +428,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-veteransalvagelead
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-salvage-lead
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: SalvagePDA
@@ -430,6 +454,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-veteransalvage
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-salvage
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -483,6 +511,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-veteranmining
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-veteran-mining
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -527,6 +559,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-seniormailtech
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-mail
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -764,6 +800,10 @@
   - type: Icon
     sprite: _Starlight/Objects/Devices/pda.rsi
     state: pda-seniorparamedic
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-paramedic
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: CentcomPDA
@@ -1099,6 +1139,10 @@
         - AstroNavCartridge
         - MedTekCartridge
         - NanoChatCartridge
+    # Gear-start - Job title loadouts
+    - type: RenameId
+      value: job-name-veteran-salvage-medic
+    # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -1131,3 +1175,7 @@
       - NewsReaderCartridge
       - AstroNavCartridge #FH
       - NanoChatCartridge # CD
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-atmos
+  # Gear-end - Job title loadouts

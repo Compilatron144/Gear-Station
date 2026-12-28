@@ -1517,6 +1517,11 @@
       - NewsReaderCartridge
       - AstroNavCartridge #FH
       - NanoChatCartridge # CD
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-engineer
+    newIcon: "JobIconSeniorEngineer"
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -1537,6 +1542,11 @@
     accentVColor: "#8900c9"
   - type: Icon
     state: pda-seniorresearcher
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-researcher
+    newIcon: "JobIconSeniorResearcher"
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseMedicalPDA
@@ -1557,6 +1567,11 @@
     accentVColor: "#B34200"
   - type: Icon
     state: pda-seniorphysician
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-physician
+    newIcon: "JobIconSeniorPhysician"
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BaseSecurityPDA
@@ -1576,6 +1591,11 @@
     accentVColor: "#DFDFDF"
   - type: Icon
     state: pda-seniorofficer
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-officer
+    newIcon: "JobIconSeniorOfficer"
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: BasePDA
@@ -1595,6 +1615,10 @@
     accentVColor: "#DFDFDF"
   - type: Icon
     state: pda-seniorcourier
+  # Gear-start - Job title loadouts
+  - type: RenameId
+    value: job-name-senior-courier
+  # Gear-end - Job title loadouts
 
 - type: entity
   parent: [ BaseContrabandTier4, BasePDA ] # Blimpuf
