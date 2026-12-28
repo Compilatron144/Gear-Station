@@ -228,5 +228,14 @@ Entries:
   id: 7001
   time: '2026-12-28T14:47:57.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/70
+- author: malyhob
+  changes:
+  - message: PDA variations now change your job title.
+    type: Add
+  - message: Added the Mixologist PDA for bartenders.
+    type: Add
+  id: 7101
+  time: '2026-12-28T17:35:43.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/71
 Order: -1
 
