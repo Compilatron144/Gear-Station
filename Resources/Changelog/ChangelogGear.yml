@@ -246,5 +246,12 @@ Entries:
   id: 6901
   time: '2026-12-30T23:56:29.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/69
+- author: DrsCat
+  changes:
+  - message: Dynamic Gamemode Balance.
+    type: Tweak
+  id: 7201
+  time: '2026-12-30T23:58:12.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/72
 Order: -1
 
