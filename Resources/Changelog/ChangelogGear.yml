@@ -237,5 +237,14 @@ Entries:
   id: 7101
   time: '2026-12-28T17:35:43.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/71
+- author: Compilatron
+  changes:
+  - message: Added document printers to Frezon.
+    type: Add
+  - message: General tweaks and fixes for Frezon.
+    type: Fix
+  id: 6901
+  time: '2026-12-30T23:56:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/69
 Order: -1
 
