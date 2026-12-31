@@ -149,3 +149,16 @@
       dependsOnComponents:
       - type: AllowSuitStorage
       displayName: Suit Storage
+    # Gear-start - tank slot
+    - name: tankstorage
+      slotTexture: tank_storage
+      slotFlags:   SUITSTORAGE
+      slotGroup: MainHotbar
+      stripTime: 3
+      uiWindowPos: 2,5
+      strippingWindowPos: 1,6
+      displayName: Tank Storage
+      whitelist:
+        tags:
+        - GasTank
+    # Gear-end - tank slot

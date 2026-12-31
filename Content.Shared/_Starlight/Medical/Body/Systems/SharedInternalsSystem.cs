@@ -265,10 +265,11 @@ public abstract partial class SharedInternalsSystem : EntitySystem
     {
         // TODO use _respirator.CanMetabolizeGas() to prioritize metabolizable gasses
         // Lookup order:
-        // 1. Back
-        // 2. Exo-slot
-        // 3. In-hand
-        // 4. Pocket/belt
+        // 1. Tank Storage // Gear
+        // 2. Back
+        // 3. Exo-slot
+        // 4. In-hand
+        // 5. Pocket/belt
         // Jetpacks will only be used as a fallback if no other tank is found
 
         // Store the first jetpack seen
@@ -277,14 +278,27 @@ public abstract partial class SharedInternalsSystem : EntitySystem
         if (!Resolve(user, ref user.Comp2, ref user.Comp3))
             return null;
 
+        // Gear-start - tank storage
+        if (_inventory.TryGetSlotEntity(user, "tankstorage", out var tankEntity, user.Comp2, user.Comp3) &&
+            TryComp<GasTankComponent>(tankEntity, out var tankGasTank) &&
+            _gasTank.CanConnectToInternals((tankEntity.Value, tankGasTank)))
+        {
+            found = (tankEntity.Value, tankGasTank);
+            if (!HasComp<JetpackComponent>(tankEntity.Value))
+            {
+                return found;
+            }
+        }
+        // Gear-end - tank storage
+
         if (_inventory.TryGetSlotEntity(user, "back", out var backEntity, user.Comp2, user.Comp3) &&
             TryComp<GasTankComponent>(backEntity, out var backGasTank) &&
             _gasTank.CanConnectToInternals((backEntity.Value, backGasTank)))
         {
-            found = (backEntity.Value, backGasTank);
+            found ??= (backEntity.Value, backGasTank); // Gear - tank storage
             if (!HasComp<JetpackComponent>(backEntity.Value))
             {
-                return found;
+                return (backEntity.Value, backGasTank); // Gear - tank storage
             }
         }
 
