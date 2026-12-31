@@ -253,5 +253,12 @@ Entries:
   id: 7201
   time: '2026-12-30T23:58:12.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/72
+- author: malyhob
+  changes:
+  - message: Fixed Particle Accelerator consoles not working.
+    type: Fix
+  id: 7301
+  time: '2026-12-31T17:21:53.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/73
 Order: -1
 
