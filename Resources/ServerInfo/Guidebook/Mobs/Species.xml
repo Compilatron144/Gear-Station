@@ -33,7 +33,7 @@
   <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Vulpkanin"/>
   <GuideEntityEmbed Entity="AppearanceXeno" Caption="Xen'Kara"/>
   <GuideEntityEmbed Entity="AppearanceNeocyte" Caption="Neocyte"/> <!--FH-->
-  <!--<GuideEntityEmbed Entity="AppearanceIPC" Caption="IPC"/> FH Gear - disable IPC -->
+  <GuideEntityEmbed Entity="AppearanceIPC" Caption="IPC"/> <!--FH-->
   </Box>
 <!-- Starlight end, reorganizing all of this alphabetically-->
 </Document>

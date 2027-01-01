@@ -1,0 +1,22 @@
+- type: entity
+  parent: BasePDA
+  id: MixologistPDA
+  name: mixologist PDA
+  description: Smells like overpriced beer.
+  components:
+  - type: Sprite
+    sprite: _Gearstation/Objects/Devices/pda.rsi
+  - type: Pda
+    id: BartenderIDCard
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-mixologist
+  - type: PdaBorderColor
+    borderColor: "#585858"
+    accentVColor: "#262626"
+  - type: Icon
+    state: pda-mixologist
+  - type: RenameId
+    value: job-name-mixologist

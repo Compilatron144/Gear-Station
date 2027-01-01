@@ -2,3 +2,8 @@
   license: "CC-BY-SA-3.0"
   copyright: "Made by xxhotgirl69 (GitHub)"
   source: "https://github.com/xxhotgirl69"
+
+- files: ["tank_storage.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by Saver310"
+  source: "https://github.com/gear-station/Gear-Station"

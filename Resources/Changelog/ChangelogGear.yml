@@ -207,5 +207,65 @@ Entries:
   id: 5601
   time: '2026-12-26T19:15:29.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/56
+- author: '[Compilatron]'
+  changes:
+  - message: Frezon now has an evac shuttle
+    type: Fix
+  id: 6701
+  time: '2026-12-27T00:08:32.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/67
+- author: inari6666
+  changes:
+  - message: Added "Dragon Attack" and "Besties Forever" lobby art.
+    type: Add
+  id: 6801
+  time: '2026-12-27T03:49:03.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/68
+- author: Saver310
+  changes:
+  - message: Eviscerated the bar mothroach.
+    type: Remove
+  id: 7001
+  time: '2026-12-28T14:47:57.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/70
+- author: malyhob
+  changes:
+  - message: PDA variations now change your job title.
+    type: Add
+  - message: Added the Mixologist PDA for bartenders.
+    type: Add
+  id: 7101
+  time: '2026-12-28T17:35:43.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/71
+- author: Compilatron
+  changes:
+  - message: Added document printers to Frezon.
+    type: Add
+  - message: General tweaks and fixes for Frezon.
+    type: Fix
+  id: 6901
+  time: '2026-12-30T23:56:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/69
+- author: DrsCat
+  changes:
+  - message: Dynamic Gamemode Balance.
+    type: Tweak
+  id: 7201
+  time: '2026-12-30T23:58:12.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/72
+- author: malyhob
+  changes:
+  - message: Fixed Particle Accelerator consoles not working.
+    type: Fix
+  id: 7301
+  time: '2026-12-31T17:21:53.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/73
+- author: malyhob
+  changes:
+  - message: Re-added IPCs to round-start species.
+    type: Add
+  id: 7401
+  time: '2026-12-31T17:22:07.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/74
 Order: -1
 
